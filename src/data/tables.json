@@ -1,0 +1,33 @@
+{
+  "viewBox": { "w": 400, "h": 640 },
+  "stage": { "x": 120, "y": 24, "w": 160, "h": 46, "label": "舞台 / 主螢幕" },
+  "entrance": { "x": 200, "y": 612, "label": "入口" },
+  "tables": [
+    { "id": "main", "number": "主桌", "shape": "rect", "x": 200, "y": 112, "w": 176, "h": 38, "r": 10 },
+
+    { "id": "t1",  "number": 1,  "shape": "round", "x": 76,  "y": 196, "r": 26 },
+    { "id": "t2",  "number": 2,  "shape": "round", "x": 152, "y": 196, "r": 26 },
+    { "id": "t3",  "number": 3,  "shape": "round", "x": 248, "y": 196, "r": 26 },
+    { "id": "t4",  "number": 4,  "shape": "round", "x": 324, "y": 196, "r": 26 },
+
+    { "id": "t5",  "number": 5,  "shape": "round", "x": 76,  "y": 276, "r": 26 },
+    { "id": "t6",  "number": 6,  "shape": "round", "x": 152, "y": 276, "r": 26 },
+    { "id": "t7",  "number": 7,  "shape": "round", "x": 248, "y": 276, "r": 26 },
+    { "id": "t8",  "number": 8,  "shape": "round", "x": 324, "y": 276, "r": 26 },
+
+    { "id": "t9",  "number": 9,  "shape": "round", "x": 76,  "y": 356, "r": 26 },
+    { "id": "t10", "number": 10, "shape": "round", "x": 152, "y": 356, "r": 26 },
+    { "id": "t11", "number": 11, "shape": "round", "x": 248, "y": 356, "r": 26 },
+    { "id": "t12", "number": 12, "shape": "round", "x": 324, "y": 356, "r": 26 },
+
+    { "id": "t13", "number": 13, "shape": "round", "x": 76,  "y": 436, "r": 26 },
+    { "id": "t14", "number": 14, "shape": "round", "x": 152, "y": 436, "r": 26 },
+    { "id": "t15", "number": 15, "shape": "round", "x": 248, "y": 436, "r": 26 },
+    { "id": "t16", "number": 16, "shape": "round", "x": 324, "y": 436, "r": 26 },
+
+    { "id": "t17", "number": 17, "shape": "round", "x": 76,  "y": 516, "r": 26 },
+    { "id": "t18", "number": 18, "shape": "round", "x": 152, "y": 516, "r": 26 },
+    { "id": "t19", "number": 19, "shape": "round", "x": 248, "y": 516, "r": 26 },
+    { "id": "t20", "number": 20, "shape": "round", "x": 324, "y": 516, "r": 26 }
+  ]
+}

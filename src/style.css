@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif-tc: 'Noto Serif TC', 'Noto Sans TC', serif;
+  --font-sans-tc: 'Noto Sans TC', system-ui, sans-serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif TC', serif;
+
+  --color-ivory: #f7fbf4;
+  --color-ivory-deep: #e6f2e0;
+  --color-paper: #ffffff;
+  --color-ink: #33422f;
+  --color-ink-soft: #647159;
+
+  --color-leaf: #7fbf8c;
+  --color-leaf-soft: #bce3c2;
+  --color-leaf-deep: #3e7a4f;
+
+  --color-groom: #3f6b52;
+  --color-groom-soft: #74a186;
+  --color-groom-tint: #e4f0e6;
+
+  --color-bride: #8aa65e;
+  --color-bride-soft: #b7cd8e;
+  --color-bride-tint: #f0f5e4;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans-tc);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  min-height: 100dvh;
+}
