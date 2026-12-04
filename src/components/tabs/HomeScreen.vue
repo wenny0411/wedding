@@ -78,7 +78,7 @@ onMounted(() => {
 <template>
   <div
     ref="frame"
-    class="relative flex min-h-full flex-col items-center overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 pb-10 pt-10 text-center"
+    class="relative flex h-full flex-col items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 py-6 text-center"
   >
     <FloatingPetals :count="10" tone="leaf" />
 
@@ -112,18 +112,18 @@ onMounted(() => {
 
       <motion.button
         ref="cta"
-        class="mt-8 w-full max-w-xs rounded-full bg-gradient-to-r from-leaf-deep to-leaf px-9 py-3.5 text-base font-medium tracking-wide text-paper shadow-lg shadow-leaf-deep/20"
+        class="mt-6 w-full max-w-xs rounded-full bg-gradient-to-r from-leaf-deep to-leaf px-9 py-3.5 text-base font-medium tracking-wide text-paper shadow-lg shadow-leaf-deep/20"
         :while-tap="{ scale: 0.96 }"
         @click="goTab('seat')"
       >
         點此查詢您的座位
       </motion.button>
 
-      <div ref="grid" class="mt-8 grid w-full grid-cols-2 gap-3">
+      <div ref="grid" class="mt-6 grid w-full grid-cols-4 gap-2">
         <motion.button
           v-for="link in quickLinks"
           :key="link.id"
-          class="flex flex-col items-center gap-2 rounded-2xl bg-paper px-2 py-4 shadow-sm ring-1 ring-black/5"
+          class="flex flex-col items-center gap-1.5 rounded-2xl bg-paper px-1 py-3 shadow-sm ring-1 ring-black/5"
           :while-tap="{ scale: 0.95 }"
           @click="goTab(link.id)"
         >
@@ -138,8 +138,8 @@ onMounted(() => {
           >
             <path :d="link.path" />
           </svg>
-          <span class="text-xs font-medium text-ink">{{ link.label }}</span>
-          <span class="text-[10px] text-ink-soft">{{ link.desc }}</span>
+          <span class="text-[11px] font-medium text-ink">{{ link.label }}</span>
+          <span class="text-[9px] text-ink-soft">{{ link.desc }}</span>
         </motion.button>
       </div>
     </div>
