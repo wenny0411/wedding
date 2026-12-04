@@ -6,6 +6,7 @@ import TabBar from './components/nav/TabBar.vue'
 import HomeScreen from './components/tabs/HomeScreen.vue'
 import TimelineScreen from './components/tabs/TimelineScreen.vue'
 import DressCodeScreen from './components/tabs/DressCodeScreen.vue'
+import TrafficScreen from './components/tabs/TrafficScreen.vue'
 import AlbumScreen from './components/tabs/AlbumScreen.vue'
 import SideSelectScreen from './components/screens/SideSelectScreen.vue'
 import NameSelectScreen from './components/screens/NameSelectScreen.vue'
@@ -18,6 +19,7 @@ const infoTabs = {
   home: HomeScreen,
   timeline: TimelineScreen,
   dresscode: DressCodeScreen,
+  traffic: TrafficScreen,
   album: AlbumScreen,
 }
 

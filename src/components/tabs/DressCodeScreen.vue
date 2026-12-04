@@ -6,8 +6,14 @@ import dresscode from '../../data/dresscode.json'
 
 const headerRef = useTemplateRef('header')
 const introRef = useTemplateRef('intro')
-const swatchesRef = useTemplateRef('swatches')
-const notesRef = useTemplateRef('notes')
+const paletteRef = useTemplateRef('palette')
+const closingRef = useTemplateRef('closing')
+
+function textOn(hex) {
+  const n = parseInt(hex.slice(1), 16)
+  const lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255
+  return lum > 0.6 ? '#5a4632' : '#ffffff'
+}
 
 onMounted(() => {
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
@@ -15,12 +21,12 @@ onMounted(() => {
   tl.fromTo(headerRef.value, { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.5 })
     .fromTo(introRef.value, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.5 }, '-=0.25')
     .fromTo(
-      swatchesRef.value.children,
+      paletteRef.value.children,
       { opacity: 0, y: 16, scale: 0.85 },
       { opacity: 1, y: 0, scale: 1, duration: 0.45, stagger: 0.06, ease: 'back.out(1.8)' },
       '-=0.2'
     )
-    .fromTo(notesRef.value.children, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.1 }, '-=0.2')
+    .fromTo(closingRef.value, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5 }, '-=0.1')
 })
 </script>
 
@@ -37,36 +43,23 @@ onMounted(() => {
       {{ dresscode.intro }}
     </p>
 
-    <div ref="swatches" class="relative mt-7 grid grid-cols-3 gap-4">
-      <div v-for="c in dresscode.colors" :key="c.hex" class="flex flex-col items-center gap-2">
-        <span
-          class="h-14 w-14 rounded-full shadow-sm ring-1 ring-black/10"
-          :style="{ background: c.hex }"
-        />
-        <span class="text-xs text-ink-soft">{{ c.name }}</span>
+    <div
+      ref="palette"
+      class="relative mt-8 flex h-[26rem] overflow-hidden rounded-3xl shadow-md ring-1 ring-black/10"
+    >
+      <div
+        v-for="c in dresscode.colors"
+        :key="c.hex"
+        class="flex flex-1 flex-col items-center justify-between px-1 py-6"
+        :style="{ background: c.hex, color: textOn(c.hex) }"
+      >
+        <span class="font-serif-tc text-base font-semibold tracking-[0.3em] [writing-mode:vertical-rl]">{{ c.name }}</span>
+        <span class="font-display text-xs tracking-wider opacity-80 [writing-mode:vertical-rl]">{{ c.hex }}</span>
       </div>
     </div>
 
-    <div ref="notes" class="relative mt-9 flex flex-col gap-4">
-      <div class="rounded-2xl bg-paper p-5 shadow-sm ring-1 ring-black/5">
-        <p class="flex items-center gap-2 font-serif-tc text-base font-semibold text-leaf-deep">
-          <span class="flex h-5 w-5 items-center justify-center rounded-full bg-leaf-deep text-xs text-paper">✓</span>
-          建議穿搭
-        </p>
-        <ul class="mt-3 flex flex-col gap-1.5 text-sm text-ink-soft">
-          <li v-for="item in dresscode.dos" :key="item">・{{ item }}</li>
-        </ul>
-      </div>
-
-      <div class="rounded-2xl bg-paper p-5 shadow-sm ring-1 ring-black/5">
-        <p class="flex items-center gap-2 font-serif-tc text-base font-semibold text-bride">
-          <span class="flex h-5 w-5 items-center justify-center rounded-full bg-bride text-xs text-paper">✕</span>
-          請避免
-        </p>
-        <ul class="mt-3 flex flex-col gap-1.5 text-sm text-ink-soft">
-          <li v-for="item in dresscode.donts" :key="item">・{{ item }}</li>
-        </ul>
-      </div>
-    </div>
+    <p ref="closing" class="relative mt-8 text-center font-serif-tc text-sm leading-relaxed tracking-wider text-ink-soft">
+      {{ dresscode.closing }}
+    </p>
   </div>
 </template>

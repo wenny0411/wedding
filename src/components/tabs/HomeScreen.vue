@@ -33,6 +33,12 @@ const quickLinks = [
     path: 'M9 4l3 2 3-2 4 3-2 3-2-1v9a1 1 0 01-1 1h-4a1 1 0 01-1-1v-9l-2 1-2-3z',
   },
   {
+    id: 'traffic',
+    label: '交通資訊',
+    desc: '前往會館',
+    path: 'M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10zM12 11.5a2 2 0 100-4 2 2 0 000 4z',
+  },
+  {
     id: 'album',
     label: '婚禮相簿',
     desc: '精選照片',
@@ -113,7 +119,7 @@ onMounted(() => {
         點此查詢您的座位
       </motion.button>
 
-      <div ref="grid" class="mt-8 grid w-full grid-cols-3 gap-3">
+      <div ref="grid" class="mt-8 grid w-full grid-cols-2 gap-3">
         <motion.button
           v-for="link in quickLinks"
           :key="link.id"
