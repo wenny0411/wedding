@@ -11,7 +11,7 @@ const props = defineProps({
 const { viewBox, stage, entrance, tables } = tablesData
 const groupRef = useTemplateRef('mapGroup')
 const wrapRef = useTemplateRef('wrap')
-const isOverview = ref(false)
+const isOverview = ref(true) // 預設顯示整場座位圖，按鈕可放大到自己的桌次
 
 function highlightedTable() {
   return tables.find((t) => t.id === props.highlightTableId) || null
@@ -56,13 +56,12 @@ let ctx
 onMounted(() => {
   ctx = gsap.context(() => {
     gsap.fromTo(wrapRef.value, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.7, ease: 'power2.out' })
-    focusOnTable()
   })
 })
 
 watch(
   () => props.highlightTableId,
-  () => focusOnTable()
+  () => showOverview()
 )
 
 onBeforeUnmount(() => ctx && ctx.revert())
@@ -173,7 +172,7 @@ defineExpose({ showOverview, focusOnTable })
       class="absolute bottom-3 right-3 rounded-full bg-paper/90 px-3.5 py-1.5 text-xs font-medium text-ink-soft shadow ring-1 ring-black/5 backdrop-blur"
       @click="toggle"
     >
-      {{ isOverview ? '回到我的座位' : '查看整場座位圖' }}
+      {{ isOverview ? '放大我的座位' : '查看整場座位圖' }}
     </button>
   </div>
 </template>

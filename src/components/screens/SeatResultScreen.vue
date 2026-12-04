@@ -75,7 +75,7 @@ onMounted(async () => {
       <SeatingMap
         v-if="selectedTable"
         :key="selectedTable.id"
-        class="h-[440px]"
+        class="h-[520px]"
         :highlight-table-id="selectedTable.id"
         :tone="tone"
       />

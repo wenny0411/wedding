@@ -1,23 +1,22 @@
 {
-  "viewBox": { "w": 400, "h": 460 },
+  "viewBox": { "w": 400, "h": 590 },
   "stage": { "x": 120, "y": 24, "w": 160, "h": 46, "label": "舞台 / 主螢幕" },
-  "entrance": { "x": 200, "y": 436, "label": "入口" },
+  "entrance": { "x": 200, "y": 566, "label": "入口" },
   "tables": [
     { "id": "main", "number": "主桌", "shape": "round", "x": 200, "y": 120, "r": 34 },
 
-    { "id": "t1",  "number": 1,  "shape": "round", "x": 76,  "y": 196, "r": 26 },
-    { "id": "t2",  "number": 2,  "shape": "round", "x": 152, "y": 196, "r": 26 },
-    { "id": "t3",  "number": 3,  "shape": "round", "x": 248, "y": 196, "r": 26 },
-    { "id": "t4",  "number": 4,  "shape": "round", "x": 324, "y": 196, "r": 26 },
+    { "id": "t1", "number": 1, "shape": "round", "x": 110, "y": 190, "r": 26 },
+    { "id": "t2", "number": 2, "shape": "round", "x": 110, "y": 252, "r": 26 },
+    { "id": "t3", "number": 3, "shape": "round", "x": 110, "y": 314, "r": 26 },
+    { "id": "t4", "number": 4, "shape": "round", "x": 110, "y": 376, "r": 26 },
+    { "id": "t5", "number": 5, "shape": "round", "x": 110, "y": 438, "r": 26 },
+    { "id": "t6", "number": 6, "shape": "round", "x": 110, "y": 500, "r": 26 },
 
-    { "id": "t5",  "number": 5,  "shape": "round", "x": 76,  "y": 276, "r": 26 },
-    { "id": "t6",  "number": 6,  "shape": "round", "x": 152, "y": 276, "r": 26 },
-    { "id": "t7",  "number": 7,  "shape": "round", "x": 248, "y": 276, "r": 26 },
-    { "id": "t8",  "number": 8,  "shape": "round", "x": 324, "y": 276, "r": 26 },
-
-    { "id": "t9",  "number": 9,  "shape": "round", "x": 76,  "y": 356, "r": 26 },
-    { "id": "t10", "number": 10, "shape": "round", "x": 152, "y": 356, "r": 26 },
-    { "id": "t11", "number": 11, "shape": "round", "x": 248, "y": 356, "r": 26 },
-    { "id": "t12", "number": 12, "shape": "round", "x": 324, "y": 356, "r": 26 }
+    { "id": "t7", "number": 7, "shape": "round", "x": 290, "y": 190, "r": 26 },
+    { "id": "t8", "number": 8, "shape": "round", "x": 290, "y": 252, "r": 26 },
+    { "id": "t9", "number": 9, "shape": "round", "x": 290, "y": 314, "r": 26 },
+    { "id": "t10", "number": 10, "shape": "round", "x": 290, "y": 376, "r": 26 },
+    { "id": "t11", "number": 11, "shape": "round", "x": 290, "y": 438, "r": 26 },
+    { "id": "t12", "number": 12, "shape": "round", "x": 290, "y": 500, "r": 26 }
   ]
 }
