@@ -37,7 +37,7 @@ const transitionKey = computed(() => (activeTab.value === 'seat' ? `seat-${step.
 </script>
 
 <template>
-  <div class="mx-auto flex h-dvh max-w-md flex-col overflow-hidden bg-ivory">
+  <div class="mx-auto flex h-dvh max-w-md flex-col overflow-hidden bg-ivory lg:max-w-5xl lg:flex-col-reverse lg:shadow-xl lg:ring-1 lg:ring-black/5">
     <div class="min-h-0 flex-1 overflow-y-auto">
       <Transition name="screen" mode="out-in">
         <component :is="currentScreen" :key="transitionKey" />

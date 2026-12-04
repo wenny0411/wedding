@@ -31,7 +31,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="relative min-h-full overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 pb-10 pt-8">
+  <div class="relative flex h-full flex-col overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 pb-6 pt-8">
     <FloatingPetals :count="6" tone="leaf" />
 
     <div ref="header" class="relative text-center">
@@ -39,13 +39,13 @@ onMounted(() => {
       <h1 class="mt-2 font-serif-tc text-2xl font-semibold text-ink">穿搭建議</h1>
     </div>
 
-    <p ref="intro" class="relative mt-6 text-center text-sm leading-relaxed text-ink-soft">
+    <p ref="intro" class="relative mt-5 text-center text-sm leading-relaxed text-ink-soft lg:mx-auto lg:max-w-2xl">
       {{ dresscode.intro }}
     </p>
 
     <div
       ref="palette"
-      class="relative mt-8 flex h-[26rem] overflow-hidden rounded-3xl shadow-md ring-1 ring-black/10"
+      class="relative mt-6 flex min-h-0 w-full flex-1 overflow-hidden lg:mx-auto lg:max-w-3xl rounded-3xl shadow-md ring-1 ring-black/10"
     >
       <div
         v-for="c in dresscode.colors"
@@ -58,7 +58,7 @@ onMounted(() => {
       </div>
     </div>
 
-    <p ref="closing" class="relative mt-8 text-center font-serif-tc text-sm leading-relaxed tracking-wider text-ink-soft">
+    <p ref="closing" class="relative mt-5 text-center font-serif-tc text-sm leading-relaxed tracking-wider text-ink-soft">
       {{ dresscode.closing }}
     </p>
   </div>

@@ -10,13 +10,13 @@ const sideTone = computed(() => (selectedSide.value === 'groom' ? 'groom' : 'bri
 
 <template>
   <div
-    class="flex min-h-full flex-col bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 pb-6 pt-8"
+    class="flex h-full flex-col overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--color-ivory-deep),_var(--color-ivory)_60%)] px-6 pb-6 pt-8"
   >
     <button class="flex w-fit items-center gap-1 text-sm text-ink-soft" @click="backToSide">
       <span aria-hidden="true">←</span> 返回
     </button>
 
-    <div class="mt-5 text-center">
+    <div class="mt-5 text-center lg:w-full">
       <p
         class="mx-auto w-fit rounded-full px-4 py-1 font-display text-sm italic tracking-wider"
         :class="sideTone === 'groom' ? 'bg-groom-tint text-groom' : 'bg-bride-tint text-bride'"
@@ -26,7 +26,7 @@ const sideTone = computed(() => (selectedSide.value === 'groom' ? 'groom' : 'bri
       <h1 class="mt-3 font-serif-tc text-xl font-semibold text-ink">請找到您的姓名</h1>
     </div>
 
-    <div class="relative mt-6">
+    <div class="relative mt-6 lg:mx-auto lg:w-full lg:max-w-xl">
       <svg
         class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-soft/60"
         viewBox="0 0 24 24"
@@ -46,7 +46,7 @@ const sideTone = computed(() => (selectedSide.value === 'groom' ? 'groom' : 'bri
       />
     </div>
 
-    <div class="mt-4 flex-1 overflow-y-auto">
+    <div class="mt-4 min-h-0 flex-1 overflow-y-auto lg:mx-auto lg:w-full lg:max-w-xl">
       <TransitionGroup
         tag="ul"
         name="list"

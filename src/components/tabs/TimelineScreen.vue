@@ -31,7 +31,7 @@ onMounted(() => {
       <h1 class="mt-2 font-serif-tc text-2xl font-semibold text-ink">婚禮流程</h1>
     </div>
 
-    <div class="relative mt-10 pl-2">
+    <div class="relative mt-10 pl-2 lg:mx-auto lg:max-w-xl">
       <div ref="line" class="absolute left-[15px] top-1 h-[calc(100%-8px)] w-px bg-leaf-soft" />
 
       <ul ref="items" class="flex flex-col gap-7">

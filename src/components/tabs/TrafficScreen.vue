@@ -33,13 +33,13 @@ onMounted(() => {
       <h1 class="mt-2 font-serif-tc text-2xl font-semibold text-ink">交通資訊</h1>
     </div>
 
-    <div ref="venue" class="relative mt-6">
+    <div ref="venue" class="relative mt-6 lg:mx-auto lg:max-w-2xl">
       <div class="rounded-2xl bg-paper p-4 text-center shadow-sm ring-1 ring-black/5">
         <p class="font-serif-tc text-base font-semibold text-ink">{{ config.venueName }}</p>
         <p class="mt-1 text-sm text-ink-soft">{{ config.venueAddress }}</p>
       </div>
       <iframe
-        class="mt-3 h-52 w-full rounded-2xl border-0 shadow-sm ring-1 ring-black/5"
+        class="mt-3 h-52 w-full rounded-2xl lg:h-72 border-0 shadow-sm ring-1 ring-black/5"
         :src="embedUrl"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
@@ -57,7 +57,7 @@ onMounted(() => {
 
     <p class="relative mt-6 text-center text-sm leading-relaxed text-ink-soft">{{ traffic.intro }}</p>
 
-    <div ref="cards" class="relative mt-5 flex flex-col gap-4">
+    <div ref="cards" class="relative mt-5 flex flex-col gap-4 lg:mx-auto lg:grid lg:max-w-4xl lg:grid-cols-3">
       <div v-for="s in traffic.sections" :key="s.id" class="rounded-2xl bg-paper p-5 shadow-sm ring-1 ring-black/5">
         <p class="flex items-center gap-2 font-serif-tc text-base font-semibold text-leaf-deep">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">

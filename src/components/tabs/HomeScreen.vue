@@ -84,12 +84,12 @@ onMounted(() => {
 
     <div class="pointer-events-none absolute inset-4 rounded-[28px] border border-leaf-soft/50" aria-hidden="true" />
 
-    <div class="relative flex w-full flex-col items-center">
+    <div class="relative flex w-full flex-col items-center lg:max-w-xl">
       <p ref="kicker" class="font-display text-sm italic tracking-[0.35em] text-leaf-deep uppercase">
         Wedding Day
       </p>
 
-      <div ref="names" class="mt-5 flex items-center gap-4 font-serif-tc text-3xl font-medium text-ink">
+      <div ref="names" class="mt-5 flex items-center gap-4 font-serif-tc text-3xl font-medium text-ink lg:text-5xl">
         <span>{{ config.groomName }}</span>
         <span class="text-xl text-leaf">&</span>
         <span>{{ config.brideName }}</span>

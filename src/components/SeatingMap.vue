@@ -72,7 +72,7 @@ defineExpose({ showOverview, focusOnTable })
 <template>
   <div ref="wrap" class="relative">
     <svg
-      class="h-full w-full touch-none rounded-2xl bg-paper ring-1 ring-black/5"
+      class="absolute inset-0 h-full w-full touch-none rounded-2xl bg-paper ring-1 ring-black/5"
       :viewBox="`0 0 ${viewBox.w} ${viewBox.h}`"
       preserveAspectRatio="xMidYMid meet"
     >

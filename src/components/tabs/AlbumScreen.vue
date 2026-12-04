@@ -40,7 +40,7 @@ onMounted(() => {
       <p class="mt-1 text-xs text-ink-soft">點擊照片可放大瀏覽</p>
     </div>
 
-    <div ref="grid" class="mt-7 columns-2 gap-3">
+    <div ref="grid" class="mt-7 columns-2 gap-3 lg:columns-4">
       <button
         v-for="(photo, i) in album"
         :key="photo.id"

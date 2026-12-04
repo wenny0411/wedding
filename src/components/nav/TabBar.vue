@@ -16,13 +16,13 @@ const ICONS = {
 
 <template>
   <nav
-    class="shrink-0 border-t border-leaf-soft/40 bg-paper/95 backdrop-blur"
+    class="shrink-0 border-t border-leaf-soft/40 bg-paper/95 backdrop-blur lg:border-b lg:border-t-0"
     style="padding-bottom: env(safe-area-inset-bottom)"
   >
-    <ul class="mx-auto flex max-w-md items-stretch justify-between px-1">
+    <ul class="mx-auto flex max-w-md items-stretch justify-between px-1 lg:max-w-3xl">
       <li v-for="tab in TABS" :key="tab.id" class="flex-1">
         <motion.button
-          class="flex w-full flex-col items-center gap-1 py-2.5 text-[11px]"
+          class="flex w-full flex-col items-center gap-1 py-2.5 text-[11px] lg:flex-row lg:justify-center lg:gap-2 lg:py-4 lg:text-sm"
           :class="activeTab === tab.id ? 'text-leaf-deep' : 'text-ink-soft'"
           :while-tap="{ scale: 0.9 }"
           @click="goTab(tab.id)"
@@ -40,7 +40,7 @@ const ICONS = {
           </svg>
           <span :class="activeTab === tab.id ? 'font-medium' : ''">{{ tab.label }}</span>
           <span
-            class="h-1 w-1 rounded-full transition-opacity"
+            class="h-1 w-1 rounded-full transition-opacity lg:hidden"
             :class="activeTab === tab.id ? 'bg-leaf-deep opacity-100' : 'opacity-0'"
           />
         </motion.button>
